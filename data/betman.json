@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02T07:26:52.761Z",
+  "updatedAt": "2026-12-03T09:40:50.040Z",
   "toto": [],
   "proto": [
     {
-      "matchId": "FC서울|멜버른 빅토리|1796205600000",
+      "matchId": "애들레이드 유나이티드|BG빠툼 유나이티드|1796292000000",
       "sport": "축구",
       "league": "승부식143 회차",
-      "homeTeam": "FC서울",
-      "awayTeam": "멜버른 빅토리",
-      "gameDate": "2026-12-02T10:00:00.000Z",
+      "homeTeam": "애들레이드 유나이티드",
+      "awayTeam": "BG빠툼 유나이티드",
+      "gameDate": "2026-12-03T10:00:00.000Z",
       "status": "발매중",
       "markets": [
         {
@@ -16,15 +16,15 @@
           "selections": [
             {
               "label": "승",
-              "odds": 1.42
+              "odds": 1.79
             },
             {
               "label": "무",
-              "odds": 4
+              "odds": 3.6
             },
             {
               "label": "패",
-              "odds": 4.8
+              "odds": 3.05
             }
           ]
         },
@@ -33,15 +33,15 @@
           "selections": [
             {
               "label": "승",
-              "odds": 2.26
+              "odds": 3.2
             },
             {
               "label": "무",
-              "odds": 3.4
+              "odds": 3.5
             },
             {
               "label": "패",
-              "odds": 2.35
+              "odds": 1.77
             }
           ],
           "line": -1
@@ -76,12 +76,12 @@
       ]
     },
     {
-      "matchId": "테꽁 비엣텔|페르십 반둥|1796205600000",
+      "matchId": "라이언시티 세일러스|타이포FC|1796292000000",
       "sport": "축구",
       "league": "승부식143 회차",
-      "homeTeam": "테꽁 비엣텔",
-      "awayTeam": "페르십 반둥",
-      "gameDate": "2026-12-02T10:00:00.000Z",
+      "homeTeam": "라이언시티 세일러스",
+      "awayTeam": "타이포FC",
+      "gameDate": "2026-12-03T10:00:00.000Z",
       "status": "발매중",
       "markets": [
         {
@@ -89,15 +89,15 @@
           "selections": [
             {
               "label": "승",
-              "odds": 3.4
+              "odds": 1.01
             },
             {
               "label": "무",
-              "odds": 3.4
+              "odds": 9.1
             },
             {
               "label": "패",
-              "odds": 1.74
+              "odds": 16
             }
           ]
         },
@@ -106,175 +106,102 @@
           "selections": [
             {
               "label": "승",
-              "odds": 1.83
+              "odds": 1.84
             },
             {
               "label": "무",
-              "odds": 3.35
+              "odds": 4
+            },
+            {
+              "label": "패",
+              "odds": 2.7
+            }
+          ],
+          "line": -3
+        },
+        {
+          "type": "언더오버",
+          "selections": [
+            {
+              "label": "언더",
+              "odds": 1.7
+            },
+            {
+              "label": "오버",
+              "odds": 1.78
+            }
+          ],
+          "line": 4.5
+        },
+        {
+          "type": "SUM",
+          "selections": [
+            {
+              "label": "홀",
+              "odds": 1.8
+            },
+            {
+              "label": "짝",
+              "odds": 1.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "matchId": "FC마치다 젤비아|탬피니스 로버스|1796292000000",
+      "sport": "축구",
+      "league": "승부식143 회차",
+      "homeTeam": "FC마치다 젤비아",
+      "awayTeam": "탬피니스 로버스",
+      "gameDate": "2026-12-03T10:00:00.000Z",
+      "status": "발매중",
+      "markets": [
+        {
+          "type": "승무패",
+          "selections": [
+            {
+              "label": "승",
+              "odds": 1.04
+            },
+            {
+              "label": "무",
+              "odds": 7.4
+            },
+            {
+              "label": "패",
+              "odds": 15
+            }
+          ]
+        },
+        {
+          "type": "핸디캡",
+          "selections": [
+            {
+              "label": "승",
+              "odds": 1.75
+            },
+            {
+              "label": "무",
+              "odds": 3.65
             },
             {
               "label": "패",
               "odds": 3.15
             }
           ],
-          "line": 1
+          "line": -2
         },
         {
           "type": "언더오버",
           "selections": [
             {
               "label": "언더",
-              "odds": 1.87
+              "odds": 1.88
             },
             {
               "label": "오버",
-              "odds": 1.63
-            }
-          ],
-          "line": 2.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.81
-            },
-            {
-              "label": "짝",
-              "odds": 1.79
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "전북 현대모터스|감바 오사카|1796205600000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "전북 현대모터스",
-      "awayTeam": "감바 오사카",
-      "gameDate": "2026-12-02T10:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.02
-            },
-            {
-              "label": "무",
-              "odds": 3.35
-            },
-            {
-              "label": "패",
-              "odds": 2.7
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 3.9
-            },
-            {
-              "label": "무",
-              "odds": 3.65
-            },
-            {
-              "label": "패",
-              "odds": 1.58
-            }
-          ],
-          "line": -1
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.92
-            },
-            {
-              "label": "오버",
-              "odds": 1.59
-            }
-          ],
-          "line": 2.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.81
-            },
-            {
-              "label": "짝",
-              "odds": 1.79
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "서울 이랜드|부산 아이파크|1796205600000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "서울 이랜드",
-      "awayTeam": "부산 아이파크",
-      "gameDate": "2026-12-02T10:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.61
-            },
-            {
-              "label": "무",
-              "odds": 3.75
-            },
-            {
-              "label": "패",
-              "odds": 3.65
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.8
-            },
-            {
-              "label": "무",
-              "odds": 3.3
-            },
-            {
-              "label": "패",
-              "odds": 1.99
-            }
-          ],
-          "line": -1
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.46
-            },
-            {
-              "label": "오버",
-              "odds": 2.15
+              "odds": 1.62
             }
           ],
           "line": 3.5
@@ -295,85 +222,12 @@
       ]
     },
     {
-      "matchId": "대구FC|화성FC|1796205600000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "대구FC",
-      "awayTeam": "화성FC",
-      "gameDate": "2026-12-02T10:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.66
-            },
-            {
-              "label": "무",
-              "odds": 3.55
-            },
-            {
-              "label": "패",
-              "odds": 3.6
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.95
-            },
-            {
-              "label": "무",
-              "odds": 3.25
-            },
-            {
-              "label": "패",
-              "odds": 1.94
-            }
-          ],
-          "line": -1
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 2
-            },
-            {
-              "label": "오버",
-              "odds": 1.54
-            }
-          ],
-          "line": 2.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "하나은행|BNK 썸|1796205600000",
+      "matchId": "고양소노 스카이거너스|서울SK 나이츠|1796292000000",
       "sport": "농구",
       "league": "승부식143 회차",
-      "homeTeam": "하나은행",
-      "awayTeam": "BNK 썸",
-      "gameDate": "2026-12-02T10:00:00.000Z",
+      "homeTeam": "고양소노 스카이거너스",
+      "awayTeam": "서울SK 나이츠",
+      "gameDate": "2026-12-03T10:00:00.000Z",
       "status": "발매중",
       "markets": [
         {
@@ -381,11 +235,11 @@
           "selections": [
             {
               "label": "승",
-              "odds": 2.27
+              "odds": 1.84
             },
             {
               "label": "패",
-              "odds": 1.41
+              "odds": 1.65
             }
           ]
         },
@@ -394,1199 +248,15 @@
           "selections": [
             {
               "label": "승",
-              "odds": 3.95
-            },
-            {
-              "label": "5",
-              "odds": 2.4
-            },
-            {
-              "label": "패",
-              "odds": 2.03
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.74
-            },
-            {
-              "label": "패",
-              "odds": 1.74
-            }
-          ],
-          "line": 3.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.73
-            },
-            {
-              "label": "오버",
-              "odds": 1.75
-            }
-          ],
-          "line": 137.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "현대캐피탈 스카이워커스|OK저축은행 읏맨|1796205600000",
-      "sport": "배구",
-      "league": "승부식143 회차",
-      "homeTeam": "현대캐피탈 스카이워커스",
-      "awayTeam": "OK저축은행 읏맨",
-      "gameDate": "2026-12-02T10:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.2
-            },
-            {
-              "label": "패",
-              "odds": 3.16
-            }
-          ]
-        },
-        {
-          "type": "세트핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.51
-            },
-            {
-              "label": "패",
-              "odds": 2.05
-            }
-          ],
-          "line": -1.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.85
-            },
-            {
-              "label": "오버",
-              "odds": 1.64
-            }
-          ],
-          "line": 182.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "한국도로공사 하이패스|정관장 레드스파크스|1796205600000",
-      "sport": "배구",
-      "league": "승부식143 회차",
-      "homeTeam": "한국도로공사 하이패스",
-      "awayTeam": "정관장 레드스파크스",
-      "gameDate": "2026-12-02T10:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.22
-            },
-            {
-              "label": "패",
-              "odds": 3.03
-            }
-          ]
-        },
-        {
-          "type": "세트핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.51
-            },
-            {
-              "label": "패",
-              "odds": 2.05
-            }
-          ],
-          "line": -1.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.74
-            },
-            {
-              "label": "오버",
-              "odds": 1.74
-            }
-          ],
-          "line": 179.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "포트FC|가시마 앤틀러스|1796213700000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "포트FC",
-      "awayTeam": "가시마 앤틀러스",
-      "gameDate": "2026-12-02T12:15:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 5.1
-            },
-            {
-              "label": "무",
-              "odds": 4.45
-            },
-            {
-              "label": "패",
-              "odds": 1.35
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.6
-            },
-            {
-              "label": "무",
-              "odds": 3.5
-            },
-            {
-              "label": "패",
-              "odds": 2.03
-            }
-          ],
-          "line": 1
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.64
-            },
-            {
-              "label": "오버",
-              "odds": 1.85
-            }
-          ],
-          "line": 3.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "바이어04 레버쿠젠|RB라이프치히|1796230800000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "바이어04 레버쿠젠",
-      "awayTeam": "RB라이프치히",
-      "gameDate": "2026-12-02T17:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.8
-            },
-            {
-              "label": "무",
-              "odds": 3.9
-            },
-            {
-              "label": "패",
-              "odds": 2.85
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
               "odds": 3
             },
             {
-              "label": "무",
-              "odds": 3.85
+              "label": "5",
+              "odds": 2.6
             },
             {
               "label": "패",
-              "odds": 1.76
-            }
-          ],
-          "line": -1
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.79
-            },
-            {
-              "label": "오버",
-              "odds": 1.69
-            }
-          ],
-          "line": 3.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "레알 소시에다드|레알 마드리드|1796234400000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "레알 소시에다드",
-      "awayTeam": "레알 마드리드",
-      "gameDate": "2026-12-02T18:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 5.1
-            },
-            {
-              "label": "무",
-              "odds": 4.65
-            },
-            {
-              "label": "패",
-              "odds": 1.33
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.7
-            },
-            {
-              "label": "무",
-              "odds": 3.65
-            },
-            {
-              "label": "패",
-              "odds": 1.93
-            }
-          ],
-          "line": 1
-        },
-        {
-          "type": "핸디캡2",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.69
-            },
-            {
-              "label": "무",
-              "odds": 4.1
-            },
-            {
-              "label": "패",
-              "odds": 3.05
-            }
-          ],
-          "line": 2
-        },
-        {
-          "type": "소수핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.04
-            },
-            {
-              "label": "패",
-              "odds": 5.32
-            }
-          ],
-          "line": 3.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.87
-            },
-            {
-              "label": "오버",
-              "odds": 1.63
-            }
-          ],
-          "line": 3.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "첼시|크리스털 팰리스|1796239800000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "첼시",
-      "awayTeam": "크리스털 팰리스",
-      "gameDate": "2026-12-02T19:30:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.46
-            },
-            {
-              "label": "무",
-              "odds": 4.05
-            },
-            {
-              "label": "패",
-              "odds": 4.35
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.3
-            },
-            {
-              "label": "무",
-              "odds": 3.45
-            },
-            {
-              "label": "패",
-              "odds": 2.28
-            }
-          ],
-          "line": -1
-        },
-        {
-          "type": "핸디캡2",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 4.1
-            },
-            {
-              "label": "무",
-              "odds": 4.3
-            },
-            {
-              "label": "패",
-              "odds": 1.46
-            }
-          ],
-          "line": -2
-        },
-        {
-          "type": "소수핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 6.28
-            },
-            {
-              "label": "패",
-              "odds": 1.01
-            }
-          ],
-          "line": -3.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.54
-            },
-            {
-              "label": "오버",
-              "odds": 2
-            }
-          ],
-          "line": 3.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "헐 시티|노팅엄 포리스트|1796239800000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "헐 시티",
-      "awayTeam": "노팅엄 포리스트",
-      "gameDate": "2026-12-02T19:30:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 3.4
-            },
-            {
-              "label": "무",
-              "odds": 3.3
-            },
-            {
-              "label": "패",
-              "odds": 1.77
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.78
-            },
-            {
-              "label": "무",
-              "odds": 3.3
-            },
-            {
-              "label": "패",
-              "odds": 3.35
-            }
-          ],
-          "line": 1
-        },
-        {
-          "type": "핸디캡2",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.2
-            },
-            {
-              "label": "무",
-              "odds": 5.2
-            },
-            {
-              "label": "패",
-              "odds": 7.3
-            }
-          ],
-          "line": 2
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.71
-            },
-            {
-              "label": "오버",
-              "odds": 1.77
-            }
-          ],
-          "line": 2.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.81
-            },
-            {
-              "label": "짝",
-              "odds": 1.79
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "리버풀|선덜랜드|1796239800000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "리버풀",
-      "awayTeam": "선덜랜드",
-      "gameDate": "2026-12-02T19:30:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.22
-            },
-            {
-              "label": "무",
-              "odds": 4.75
-            },
-            {
-              "label": "패",
-              "odds": 7.5
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.77
-            },
-            {
-              "label": "무",
-              "odds": 3.4
-            },
-            {
-              "label": "패",
-              "odds": 3.3
-            }
-          ],
-          "line": -1
-        },
-        {
-          "type": "핸디캡2",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.85
-            },
-            {
-              "label": "무",
-              "odds": 3.65
-            },
-            {
-              "label": "패",
-              "odds": 1.86
-            }
-          ],
-          "line": -2
-        },
-        {
-          "type": "소수핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 5.08
-            },
-            {
-              "label": "패",
-              "odds": 1.05
-            }
-          ],
-          "line": -3.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.46
-            },
-            {
-              "label": "오버",
-              "odds": 2.15
-            }
-          ],
-          "line": 3.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "맨체스터 시티|리즈 유나이티드|1796239800000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "맨체스터 시티",
-      "awayTeam": "리즈 유나이티드",
-      "gameDate": "2026-12-02T19:30:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.52
-            },
-            {
-              "label": "무",
-              "odds": 3.85
-            },
-            {
-              "label": "패",
-              "odds": 4.1
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.5
-            },
-            {
-              "label": "무",
-              "odds": 3.4
-            },
-            {
-              "label": "패",
-              "odds": 2.13
-            }
-          ],
-          "line": -1
-        },
-        {
-          "type": "핸디캡2",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 4.55
-            },
-            {
-              "label": "무",
-              "odds": 4.45
-            },
-            {
-              "label": "패",
-              "odds": 1.39
-            }
-          ],
-          "line": -2
-        },
-        {
-          "type": "소수핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 6.28
-            },
-            {
-              "label": "패",
-              "odds": 1.01
-            }
-          ],
-          "line": -3.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.47
-            },
-            {
-              "label": "오버",
-              "odds": 2.13
-            }
-          ],
-          "line": 3.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "프랑크푸르트|도르트문트|1796240700000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "프랑크푸르트",
-      "awayTeam": "도르트문트",
-      "gameDate": "2026-12-02T19:45:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.75
-            },
-            {
-              "label": "무",
-              "odds": 3.85
-            },
-            {
-              "label": "패",
-              "odds": 1.85
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.7
-            },
-            {
-              "label": "무",
-              "odds": 3.9
-            },
-            {
-              "label": "패",
-              "odds": 3.15
-            }
-          ],
-          "line": 1
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.72
-            },
-            {
-              "label": "오버",
-              "odds": 1.76
-            }
-          ],
-          "line": 3.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "포르튀나 시타르트|트벤테|1796241600000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "포르튀나 시타르트",
-      "awayTeam": "트벤테",
-      "gameDate": "2026-12-02T20:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 6.1
-            },
-            {
-              "label": "무",
-              "odds": 4.45
-            },
-            {
-              "label": "패",
-              "odds": 1.29
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.75
-            },
-            {
-              "label": "무",
-              "odds": 3.5
-            },
-            {
-              "label": "패",
-              "odds": 1.95
-            }
-          ],
-          "line": 1
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.62
-            },
-            {
-              "label": "오버",
-              "odds": 1.88
-            }
-          ],
-          "line": 3.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "애스턴 빌라|에버턴|1796242500000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "애스턴 빌라",
-      "awayTeam": "에버턴",
-      "gameDate": "2026-12-02T20:15:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.8
-            },
-            {
-              "label": "무",
-              "odds": 3.45
-            },
-            {
-              "label": "패",
-              "odds": 3.15
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 3.3
-            },
-            {
-              "label": "무",
-              "odds": 3.45
-            },
-            {
-              "label": "패",
-              "odds": 1.75
-            }
-          ],
-          "line": -1
-        },
-        {
-          "type": "핸디캡2",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 6.9
-            },
-            {
-              "label": "무",
-              "odds": 5.2
-            },
-            {
-              "label": "패",
-              "odds": 1.21
-            }
-          ],
-          "line": -2
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.97
-            },
-            {
-              "label": "오버",
-              "odds": 1.56
-            }
-          ],
-          "line": 2.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.81
-            },
-            {
-              "label": "짝",
-              "odds": 1.79
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "AFC본머스|브라이턴&호브 앨비언|1796242500000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "AFC본머스",
-      "awayTeam": "브라이턴&호브 앨비언",
-      "gameDate": "2026-12-02T20:15:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.98
-            },
-            {
-              "label": "무",
-              "odds": 3.4
-            },
-            {
-              "label": "패",
-              "odds": 2.75
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 3.8
-            },
-            {
-              "label": "무",
-              "odds": 3.6
-            },
-            {
-              "label": "패",
-              "odds": 1.61
-            }
-          ],
-          "line": -1
-        },
-        {
-          "type": "핸디캡2",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 8.3
-            },
-            {
-              "label": "무",
-              "odds": 5.8
-            },
-            {
-              "label": "패",
-              "odds": 1.15
-            }
-          ],
-          "line": -2
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.97
-            },
-            {
-              "label": "오버",
-              "odds": 1.56
-            }
-          ],
-          "line": 2.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.81
-            },
-            {
-              "label": "짝",
-              "odds": 1.79
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "브렌트퍼드|아스널|1796242500000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "브렌트퍼드",
-      "awayTeam": "아스널",
-      "gameDate": "2026-12-02T20:15:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 3.3
-            },
-            {
-              "label": "무",
-              "odds": 3.4
-            },
-            {
-              "label": "패",
-              "odds": 1.77
+              "odds": 2.25
             }
           ]
         },
@@ -1598,432 +268,11 @@
               "odds": 1.8
             },
             {
-              "label": "무",
-              "odds": 3.4
-            },
-            {
               "label": "패",
-              "odds": 3.2
+              "odds": 1.68
             }
           ],
-          "line": 1
-        },
-        {
-          "type": "핸디캡2",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.22
-            },
-            {
-              "label": "무",
-              "odds": 5.1
-            },
-            {
-              "label": "패",
-              "odds": 6.8
-            }
-          ],
-          "line": 2
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.89
-            },
-            {
-              "label": "오버",
-              "odds": 1.61
-            }
-          ],
-          "line": 2.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.81
-            },
-            {
-              "label": "짝",
-              "odds": 1.79
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "뉴캐슬 유나이티드|맨체스터 유나이티드|1796242500000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "뉴캐슬 유나이티드",
-      "awayTeam": "맨체스터 유나이티드",
-      "gameDate": "2026-12-02T20:15:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.05
-            },
-            {
-              "label": "무",
-              "odds": 3.65
-            },
-            {
-              "label": "패",
-              "odds": 2.5
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 3.75
-            },
-            {
-              "label": "무",
-              "odds": 3.85
-            },
-            {
-              "label": "패",
-              "odds": 1.57
-            }
-          ],
-          "line": -1
-        },
-        {
-          "type": "핸디캡2",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 7.9
-            },
-            {
-              "label": "무",
-              "odds": 6
-            },
-            {
-              "label": "패",
-              "odds": 1.15
-            }
-          ],
-          "line": -2
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.57
-            },
-            {
-              "label": "오버",
-              "odds": 1.95
-            }
-          ],
-          "line": 3.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "바르셀로나|아틀레티코 마드리드|1796243400000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "바르셀로나",
-      "awayTeam": "아틀레티코 마드리드",
-      "gameDate": "2026-12-02T20:30:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.29
-            },
-            {
-              "label": "무",
-              "odds": 4.85
-            },
-            {
-              "label": "패",
-              "odds": 5.5
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.83
-            },
-            {
-              "label": "무",
-              "odds": 3.75
-            },
-            {
-              "label": "패",
-              "odds": 2.85
-            }
-          ],
-          "line": -1
-        },
-        {
-          "type": "핸디캡2",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.85
-            },
-            {
-              "label": "무",
-              "odds": 4.05
-            },
-            {
-              "label": "패",
-              "odds": 1.77
-            }
-          ],
-          "line": -2
-        },
-        {
-          "type": "소수핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 4.85
-            },
-            {
-              "label": "패",
-              "odds": 1.06
-            }
-          ],
-          "line": -3.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.94
-            },
-            {
-              "label": "오버",
-              "odds": 1.58
-            }
-          ],
-          "line": 3.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "뉴잉글랜드 레벌루션|필라델피아 유니언|1796256000000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "뉴잉글랜드 레벌루션",
-      "awayTeam": "필라델피아 유니언",
-      "gameDate": "2026-12-03T00:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.55
-            },
-            {
-              "label": "무",
-              "odds": 3.45
-            },
-            {
-              "label": "패",
-              "odds": 2.08
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.55
-            },
-            {
-              "label": "무",
-              "odds": 3.75
-            },
-            {
-              "label": "패",
-              "odds": 4
-            }
-          ],
-          "line": 1
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 2.07
-            },
-            {
-              "label": "오버",
-              "odds": 1.5
-            }
-          ],
-          "line": 2.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "디트로이트 피스톤스|멤피스 그리즐리스|1796256000000",
-      "sport": "농구",
-      "league": "승부식143 회차",
-      "homeTeam": "디트로이트 피스톤스",
-      "awayTeam": "멤피스 그리즐리스",
-      "gameDate": "2026-12-03T00:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.21
-            },
-            {
-              "label": "패",
-              "odds": 3.1
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.77
-            },
-            {
-              "label": "패",
-              "odds": 1.71
-            }
-          ],
-          "line": -7.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.75
-            },
-            {
-              "label": "오버",
-              "odds": 1.73
-            }
-          ],
-          "line": 216.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "필라델피아 76s|덴버 너게츠|1796256000000",
-      "sport": "농구",
-      "league": "승부식143 회차",
-      "homeTeam": "필라델피아 76s",
-      "awayTeam": "덴버 너게츠",
-      "gameDate": "2026-12-03T00:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.35
-            },
-            {
-              "label": "패",
-              "odds": 1.38
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.74
-            },
-            {
-              "label": "패",
-              "odds": 1.74
-            }
-          ],
-          "line": 4.5
+          "line": 1.5
         },
         {
           "type": "언더오버",
@@ -2037,7 +286,7 @@
               "odds": 1.75
             }
           ],
-          "line": 224.5
+          "line": 167.5
         },
         {
           "type": "SUM",
@@ -2055,77 +304,12 @@
       ]
     },
     {
-      "matchId": "보스턴 셀틱스|샬럿 호네츠|1796257800000",
+      "matchId": "창원LG 세이커스|안양정관장 레드부스터스|1796292000000",
       "sport": "농구",
       "league": "승부식143 회차",
-      "homeTeam": "보스턴 셀틱스",
-      "awayTeam": "샬럿 호네츠",
-      "gameDate": "2026-12-03T00:30:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.05
-            },
-            {
-              "label": "패",
-              "odds": 5.08
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.74
-            },
-            {
-              "label": "패",
-              "odds": 1.74
-            }
-          ],
-          "line": -11.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.73
-            },
-            {
-              "label": "오버",
-              "odds": 1.75
-            }
-          ],
-          "line": 207.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "댈러스 매버릭스|올랜도 매직|1796259600000",
-      "sport": "농구",
-      "league": "승부식143 회차",
-      "homeTeam": "댈러스 매버릭스",
-      "awayTeam": "올랜도 매직",
-      "gameDate": "2026-12-03T01:00:00.000Z",
+      "homeTeam": "창원LG 세이커스",
+      "awayTeam": "안양정관장 레드부스터스",
+      "gameDate": "2026-12-03T10:00:00.000Z",
       "status": "발매중",
       "markets": [
         {
@@ -2142,6 +326,23 @@
           ]
         },
         {
+          "type": "승5패",
+          "selections": [
+            {
+              "label": "승",
+              "odds": 2.38
+            },
+            {
+              "label": "5",
+              "odds": 2.55
+            },
+            {
+              "label": "패",
+              "odds": 2.85
+            }
+          ]
+        },
+        {
           "type": "핸디캡",
           "selections": [
             {
@@ -2160,266 +361,6 @@
           "selections": [
             {
               "label": "언더",
-              "odds": 1.73
-            },
-            {
-              "label": "오버",
-              "odds": 1.75
-            }
-          ],
-          "line": 218.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "밀워키 벅스|뉴욕 닉스|1796259600000",
-      "sport": "농구",
-      "league": "승부식143 회차",
-      "homeTeam": "밀워키 벅스",
-      "awayTeam": "뉴욕 닉스",
-      "gameDate": "2026-12-03T01:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 3.39
-            },
-            {
-              "label": "패",
-              "odds": 1.17
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.68
-            },
-            {
-              "label": "패",
-              "odds": 1.8
-            }
-          ],
-          "line": 8.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.73
-            },
-            {
-              "label": "오버",
-              "odds": 1.75
-            }
-          ],
-          "line": 220.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "뉴올리언스 펠리컨스|LA 레이커스|1796259600000",
-      "sport": "농구",
-      "league": "승부식143 회차",
-      "homeTeam": "뉴올리언스 펠리컨스",
-      "awayTeam": "LA 레이커스",
-      "gameDate": "2026-12-03T01:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 3.9
-            },
-            {
-              "label": "패",
-              "odds": 1.12
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.8
-            },
-            {
-              "label": "패",
-              "odds": 1.68
-            }
-          ],
-          "line": 8.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.77
-            },
-            {
-              "label": "오버",
-              "odds": 1.71
-            }
-          ],
-          "line": 229.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "오클라호마시티 썬더|브루클린 네츠|1796259600000",
-      "sport": "농구",
-      "league": "승부식143 회차",
-      "homeTeam": "오클라호마시티 썬더",
-      "awayTeam": "브루클린 네츠",
-      "gameDate": "2026-12-03T01:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.06
-            },
-            {
-              "label": "패",
-              "odds": 4.85
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.7
-            },
-            {
-              "label": "패",
-              "odds": 1.78
-            }
-          ],
-          "line": -10.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.77
-            },
-            {
-              "label": "오버",
-              "odds": 1.71
-            }
-          ],
-          "line": 221.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "애틀랜타 호크스|인디애나 페이서스|1796259600000",
-      "sport": "농구",
-      "league": "승부식143 회차",
-      "homeTeam": "애틀랜타 호크스",
-      "awayTeam": "인디애나 페이서스",
-      "gameDate": "2026-12-03T01:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.26
-            },
-            {
-              "label": "패",
-              "odds": 2.81
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.77
-            },
-            {
-              "label": "패",
-              "odds": 1.71
-            }
-          ],
-          "line": -6.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
               "odds": 1.76
             },
             {
@@ -2427,7 +368,7 @@
               "odds": 1.72
             }
           ],
-          "line": 229.5
+          "line": 165.5
         },
         {
           "type": "SUM",
@@ -2445,12 +386,12 @@
       ]
     },
     {
-      "matchId": "샌안토니오 스퍼스|토론토 랩터스|1796259600000",
-      "sport": "농구",
+      "matchId": "대한항공 점보스|한국전력 빅스톰|1796292000000",
+      "sport": "배구",
       "league": "승부식143 회차",
-      "homeTeam": "샌안토니오 스퍼스",
-      "awayTeam": "토론토 랩터스",
-      "gameDate": "2026-12-03T01:00:00.000Z",
+      "homeTeam": "대한항공 점보스",
+      "awayTeam": "한국전력 빅스톰",
+      "gameDate": "2026-12-03T10:00:00.000Z",
       "status": "발매중",
       "markets": [
         {
@@ -2458,41 +399,41 @@
           "selections": [
             {
               "label": "승",
-              "odds": 1.05
+              "odds": 1.36
             },
             {
               "label": "패",
-              "odds": 5.08
+              "odds": 2.41
             }
           ]
         },
         {
-          "type": "핸디캡",
+          "type": "세트핸디캡",
           "selections": [
             {
               "label": "승",
-              "odds": 1.78
+              "odds": 1.76
             },
             {
               "label": "패",
-              "odds": 1.7
+              "odds": 1.72
             }
           ],
-          "line": -11.5
+          "line": -1.5
         },
         {
           "type": "언더오버",
           "selections": [
             {
               "label": "언더",
-              "odds": 1.72
+              "odds": 1.85
             },
             {
               "label": "오버",
-              "odds": 1.76
+              "odds": 1.64
             }
           ],
-          "line": 216.5
+          "line": 186.5
         },
         {
           "type": "SUM",
@@ -2510,12 +451,77 @@
       ]
     },
     {
-      "matchId": "세인트루이스 시티SC|LAFC|1796261400000",
+      "matchId": "GS칼텍스 서울Kixx|IBK기업은행 알토스|1796292000000",
+      "sport": "배구",
+      "league": "승부식143 회차",
+      "homeTeam": "GS칼텍스 서울Kixx",
+      "awayTeam": "IBK기업은행 알토스",
+      "gameDate": "2026-12-03T10:00:00.000Z",
+      "status": "발매중",
+      "markets": [
+        {
+          "type": "승패",
+          "selections": [
+            {
+              "label": "승",
+              "odds": 1.32
+            },
+            {
+              "label": "패",
+              "odds": 2.55
+            }
+          ]
+        },
+        {
+          "type": "세트핸디캡",
+          "selections": [
+            {
+              "label": "승",
+              "odds": 1.65
+            },
+            {
+              "label": "패",
+              "odds": 1.84
+            }
+          ],
+          "line": -1.5
+        },
+        {
+          "type": "언더오버",
+          "selections": [
+            {
+              "label": "언더",
+              "odds": 1.92
+            },
+            {
+              "label": "오버",
+              "odds": 1.59
+            }
+          ],
+          "line": 181.5
+        },
+        {
+          "type": "SUM",
+          "selections": [
+            {
+              "label": "홀",
+              "odds": 1.8
+            },
+            {
+              "label": "짝",
+              "odds": 1.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "matchId": "킷치SC|쿠칭시티|1796300100000",
       "sport": "축구",
       "league": "승부식143 회차",
-      "homeTeam": "세인트루이스 시티SC",
-      "awayTeam": "LAFC",
-      "gameDate": "2026-12-03T01:30:00.000Z",
+      "homeTeam": "킷치SC",
+      "awayTeam": "쿠칭시티",
+      "gameDate": "2026-12-03T12:15:00.000Z",
       "status": "발매중",
       "markets": [
         {
@@ -2523,15 +529,15 @@
           "selections": [
             {
               "label": "승",
-              "odds": 2.35
+              "odds": 1.93
             },
             {
               "label": "무",
-              "odds": 3.5
+              "odds": 3.55
             },
             {
               "label": "패",
-              "odds": 2.21
+              "odds": 2.75
             }
           ]
         },
@@ -2540,18 +546,18 @@
           "selections": [
             {
               "label": "승",
-              "odds": 1.48
+              "odds": 3.5
             },
             {
               "label": "무",
-              "odds": 3.95
+              "odds": 3.75
             },
             {
               "label": "패",
-              "odds": 4.3
+              "odds": 1.64
             }
           ],
-          "line": 1
+          "line": -1
         },
         {
           "type": "언더오버",
@@ -2566,209 +572,6 @@
             }
           ],
           "line": 3.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "피닉스 선즈|새크라멘토 킹스|1796263200000",
-      "sport": "농구",
-      "league": "승부식143 회차",
-      "homeTeam": "피닉스 선즈",
-      "awayTeam": "새크라멘토 킹스",
-      "gameDate": "2026-12-03T02:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.08
-            },
-            {
-              "label": "패",
-              "odds": 4.47
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.78
-            },
-            {
-              "label": "패",
-              "odds": 1.7
-            }
-          ],
-          "line": -10.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.73
-            },
-            {
-              "label": "오버",
-              "odds": 1.75
-            }
-          ],
-          "line": 225.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.8
-            },
-            {
-              "label": "짝",
-              "odds": 1.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "새너제이 어스퀘이크스|휴스턴 다이너모FC|1796266800000",
-      "sport": "축구",
-      "league": "승부식143 회차",
-      "homeTeam": "새너제이 어스퀘이크스",
-      "awayTeam": "휴스턴 다이너모FC",
-      "gameDate": "2026-12-03T03:00:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승무패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.89
-            },
-            {
-              "label": "무",
-              "odds": 3.4
-            },
-            {
-              "label": "패",
-              "odds": 2.95
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 3.55
-            },
-            {
-              "label": "무",
-              "odds": 3.55
-            },
-            {
-              "label": "패",
-              "odds": 1.67
-            }
-          ],
-          "line": -1
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.97
-            },
-            {
-              "label": "오버",
-              "odds": 1.56
-            }
-          ],
-          "line": 2.5
-        },
-        {
-          "type": "SUM",
-          "selections": [
-            {
-              "label": "홀",
-              "odds": 1.81
-            },
-            {
-              "label": "짝",
-              "odds": 1.79
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "matchId": "LA 클리퍼스|미네소타 팀버울브스|1796268600000",
-      "sport": "농구",
-      "league": "승부식143 회차",
-      "homeTeam": "LA 클리퍼스",
-      "awayTeam": "미네소타 팀버울브스",
-      "gameDate": "2026-12-03T03:30:00.000Z",
-      "status": "발매중",
-      "markets": [
-        {
-          "type": "승패",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 2.48
-            },
-            {
-              "label": "패",
-              "odds": 1.34
-            }
-          ]
-        },
-        {
-          "type": "핸디캡",
-          "selections": [
-            {
-              "label": "승",
-              "odds": 1.7
-            },
-            {
-              "label": "패",
-              "odds": 1.78
-            }
-          ],
-          "line": 5.5
-        },
-        {
-          "type": "언더오버",
-          "selections": [
-            {
-              "label": "언더",
-              "odds": 1.77
-            },
-            {
-              "label": "오버",
-              "odds": 1.71
-            }
-          ],
-          "line": 216.5
         },
         {
           "type": "SUM",
@@ -2816,15 +619,15 @@
           "selections": [
             {
               "label": "승",
-              "odds": 2.75
+              "odds": 2.95
             },
             {
               "label": "무",
-              "odds": 3.3
+              "odds": 3.2
             },
             {
               "label": "패",
-              "odds": 2.02
+              "odds": 1.96
             }
           ],
           "line": -1
@@ -2852,11 +655,11 @@
           "selections": [
             {
               "label": "언더",
-              "odds": 1.94
+              "odds": 1.84
             },
             {
               "label": "오버",
-              "odds": 1.58
+              "odds": 1.65
             }
           ],
           "line": 2.5
@@ -2965,6 +768,201 @@
             }
           ],
           "line": 3.5
+        },
+        {
+          "type": "SUM",
+          "selections": [
+            {
+              "label": "홀",
+              "odds": 1.8
+            },
+            {
+              "label": "짝",
+              "odds": 1.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "matchId": "마이애미 히트|워싱턴 위저즈|1796344200000",
+      "sport": "농구",
+      "league": "승부식143 회차",
+      "homeTeam": "마이애미 히트",
+      "awayTeam": "워싱턴 위저즈",
+      "gameDate": "2026-12-04T00:30:00.000Z",
+      "status": "발매중",
+      "markets": [
+        {
+          "type": "승패",
+          "selections": [
+            {
+              "label": "승",
+              "odds": 1.07
+            },
+            {
+              "label": "패",
+              "odds": 4.65
+            }
+          ]
+        },
+        {
+          "type": "핸디캡",
+          "selections": [
+            {
+              "label": "승",
+              "odds": 1.74
+            },
+            {
+              "label": "패",
+              "odds": 1.74
+            }
+          ],
+          "line": -10.5
+        },
+        {
+          "type": "언더오버",
+          "selections": [
+            {
+              "label": "언더",
+              "odds": 1.73
+            },
+            {
+              "label": "오버",
+              "odds": 1.75
+            }
+          ],
+          "line": 230.5
+        },
+        {
+          "type": "SUM",
+          "selections": [
+            {
+              "label": "홀",
+              "odds": 1.8
+            },
+            {
+              "label": "짝",
+              "odds": 1.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "matchId": "시카고 불스|클리블랜드 캐벌리어스|1796346000000",
+      "sport": "농구",
+      "league": "승부식143 회차",
+      "homeTeam": "시카고 불스",
+      "awayTeam": "클리블랜드 캐벌리어스",
+      "gameDate": "2026-12-04T01:00:00.000Z",
+      "status": "발매중",
+      "markets": [
+        {
+          "type": "승패",
+          "selections": [
+            {
+              "label": "승",
+              "odds": 2.3
+            },
+            {
+              "label": "패",
+              "odds": 1.4
+            }
+          ]
+        },
+        {
+          "type": "핸디캡",
+          "selections": [
+            {
+              "label": "승",
+              "odds": 1.73
+            },
+            {
+              "label": "패",
+              "odds": 1.75
+            }
+          ],
+          "line": 4.5
+        },
+        {
+          "type": "언더오버",
+          "selections": [
+            {
+              "label": "언더",
+              "odds": 1.74
+            },
+            {
+              "label": "오버",
+              "odds": 1.74
+            }
+          ],
+          "line": 238.5
+        },
+        {
+          "type": "SUM",
+          "selections": [
+            {
+              "label": "홀",
+              "odds": 1.8
+            },
+            {
+              "label": "짝",
+              "odds": 1.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "matchId": "포틀랜드 트레일블레이저스|유타 재즈|1796353200000",
+      "sport": "농구",
+      "league": "승부식143 회차",
+      "homeTeam": "포틀랜드 트레일블레이저스",
+      "awayTeam": "유타 재즈",
+      "gameDate": "2026-12-04T03:00:00.000Z",
+      "status": "발매중",
+      "markets": [
+        {
+          "type": "승패",
+          "selections": [
+            {
+              "label": "승",
+              "odds": 1.1
+            },
+            {
+              "label": "패",
+              "odds": 4.16
+            }
+          ]
+        },
+        {
+          "type": "핸디캡",
+          "selections": [
+            {
+              "label": "승",
+              "odds": 1.73
+            },
+            {
+              "label": "패",
+              "odds": 1.75
+            }
+          ],
+          "line": -10.5
+        },
+        {
+          "type": "언더오버",
+          "selections": [
+            {
+              "label": "언더",
+              "odds": 1.74
+            },
+            {
+              "label": "오버",
+              "odds": 1.74
+            }
+          ],
+          "line": 225.5
         },
         {
           "type": "SUM",
