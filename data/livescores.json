@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:31:24.234Z",
+  "updatedAt": "2026-12-18T23:17:14.773Z",
   "count": 212,
   "scores": [
     {
@@ -293,82 +293,81 @@
     {
       "homeTeam": "알 타아원",
       "awayTeam": "알 파이살리",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "LIVE",
+      "status": "FINISHED",
       "timestamp": 1797637500000,
-      "sport": "축구",
-      "minute": "전반 40'"
+      "sport": "축구"
     },
     {
       "homeTeam": "카심파샤",
       "awayTeam": "페네르바체",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "timestamp": 1797645600000,
       "sport": "축구"
     },
     {
       "homeTeam": "아메드",
       "awayTeam": "괴체페",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "timestamp": 1797645600000,
       "sport": "축구"
     },
     {
       "homeTeam": "프로시노네",
       "awayTeam": "라치오",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 2,
+      "awayScore": 6,
+      "status": "FINISHED",
       "timestamp": 1797647400000,
       "sport": "축구"
     },
     {
       "homeTeam": "텔스타",
       "awayTeam": "빌럼 II",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "timestamp": 1797652800000,
       "sport": "축구"
     },
     {
       "homeTeam": "바이에른 뮌헨",
       "awayTeam": "브레멘",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "timestamp": 1797654600000,
       "sport": "축구"
     },
     {
       "homeTeam": "앤트워프",
       "awayTeam": "뢰번",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "timestamp": 1797655500000,
       "sport": "축구"
     },
     {
       "homeTeam": "레체",
       "awayTeam": "인테르",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 1,
+      "awayScore": 5,
+      "status": "FINISHED",
       "timestamp": 1797655500000,
       "sport": "축구"
     },
     {
       "homeTeam": "웨스트 브롬",
       "awayTeam": "셰필드",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "timestamp": 1797656400000,
       "sport": "축구"
     },
@@ -807,8 +806,26 @@
     {
       "homeTeam": "프로시노네",
       "awayTeam": "라치오",
-      "homeScore": 0,
+      "homeScore": 2,
+      "awayScore": 6,
+      "status": "SCHEDULED",
+      "timestamp": 1797615000000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "코트부스",
+      "awayTeam": "홀슈타인킬",
+      "homeScore": 1,
       "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797615000000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "뉘른베르크",
+      "awayTeam": "오스나브뤼크",
+      "homeScore": 2,
+      "awayScore": 2,
       "status": "SCHEDULED",
       "timestamp": 1797615000000,
       "sport": "축구"
@@ -816,7 +833,7 @@
     {
       "homeTeam": "SC텔스타",
       "awayTeam": "빌렘II",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
       "status": "SCHEDULED",
       "timestamp": 1797620400000,
@@ -825,8 +842,17 @@
     {
       "homeTeam": "바이에른뮌헨",
       "awayTeam": "브레멘",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797622200000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "헬라스베로나",
+      "awayTeam": "크레모네세",
+      "homeScore": 2,
+      "awayScore": 2,
       "status": "SCHEDULED",
       "timestamp": 1797622200000,
       "sport": "축구"
@@ -834,8 +860,8 @@
     {
       "homeTeam": "US레체",
       "awayTeam": "인테르",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 1,
+      "awayScore": 5,
       "status": "SCHEDULED",
       "timestamp": 1797623100000,
       "sport": "축구"
@@ -843,7 +869,7 @@
     {
       "homeTeam": "W브롬위치",
       "awayTeam": "셰필드U",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
       "status": "SCHEDULED",
       "timestamp": 1797624000000,
@@ -1039,15 +1065,6 @@
       "sport": "축구"
     },
     {
-      "homeTeam": "코트부스",
-      "awayTeam": "홀슈타인킬",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
-      "timestamp": 1797683400000,
-      "sport": "축구"
-    },
-    {
       "homeTeam": "다름슈타트",
       "awayTeam": "그루터퓌르트",
       "homeScore": 0,
@@ -1077,15 +1094,6 @@
     {
       "homeTeam": "칼스루헤",
       "awayTeam": "드레스덴",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
-      "timestamp": 1797683400000,
-      "sport": "축구"
-    },
-    {
-      "homeTeam": "뉘른베르크",
-      "awayTeam": "오스나브뤼크",
       "homeScore": 0,
       "awayScore": 0,
       "status": "SCHEDULED",
@@ -1203,15 +1211,6 @@
     {
       "homeTeam": "팔레르모",
       "awayTeam": "V엔텔라",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
-      "timestamp": 1797688800000,
-      "sport": "축구"
-    },
-    {
-      "homeTeam": "헬라스베로나",
-      "awayTeam": "크레모네세",
       "homeScore": 0,
       "awayScore": 0,
       "status": "SCHEDULED",
