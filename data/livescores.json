@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T08:56:14.172Z",
-  "count": 155,
+  "updatedAt": "2026-12-18T15:31:24.234Z",
+  "count": 212,
   "scores": [
     {
       "homeTeam": "알 힐랄",
@@ -248,45 +248,45 @@
     {
       "homeTeam": "IBK기업은행",
       "awayTeam": "현대건설",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "timestamp": 1797620400000,
       "sport": "배구"
     },
     {
       "homeTeam": "한국전력",
       "awayTeam": "우리카드",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "timestamp": 1797620400000,
       "sport": "배구"
     },
     {
       "homeTeam": "삼성생명",
       "awayTeam": "하나은행",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 81,
+      "awayScore": 86,
+      "status": "FINISHED",
       "timestamp": 1797620400000,
       "sport": "농구"
     },
     {
       "homeTeam": "서울 삼성",
       "awayTeam": "고양 소노",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 71,
+      "awayScore": 79,
+      "status": "FINISHED",
       "timestamp": 1797620400000,
       "sport": "농구"
     },
     {
       "homeTeam": "알 칼리즈",
       "awayTeam": "알 디리야",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 1,
+      "awayScore": 5,
+      "status": "FINISHED",
       "timestamp": 1797631200000,
       "sport": "축구"
     },
@@ -295,276 +295,511 @@
       "awayTeam": "알 파이살리",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "timestamp": 1797637500000,
-      "sport": "축구"
+      "sport": "축구",
+      "minute": "전반 40'"
     },
     {
-      "homeTeam": "PSG",
-      "awayTeam": "마멜로디",
-      "homeScore": 2,
+      "homeTeam": "카심파샤",
+      "awayTeam": "페네르바체",
+      "homeScore": 0,
       "awayScore": 0,
-      "status": "FINISHED",
-      "timestamp": 1797469200000,
+      "status": "SCHEDULED",
+      "timestamp": 1797645600000,
       "sport": "축구"
     },
     {
-      "homeTeam": "레디스",
-      "awayTeam": "소시에다드",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "FINISHED",
-      "timestamp": 1797476400000,
-      "sport": "축구"
-    },
-    {
-      "homeTeam": "지로나",
-      "awayTeam": "알라베스",
+      "homeTeam": "아메드",
+      "awayTeam": "괴체페",
       "homeScore": 0,
-      "awayScore": 3,
-      "status": "FINISHED",
-      "timestamp": 1797476400000,
-      "sport": "축구"
-    },
-    {
-      "homeTeam": "카스테욘",
-      "awayTeam": "알바세테",
-      "homeScore": 3,
-      "awayScore": 1,
-      "status": "FINISHED",
-      "timestamp": 1797476400000,
-      "sport": "축구"
-    },
-    {
-      "homeTeam": "크리스털",
-      "awayTeam": "선덜랜드",
-      "homeScore": 1,
       "awayScore": 0,
-      "status": "FINISHED",
-      "timestamp": 1797481800000,
+      "status": "SCHEDULED",
+      "timestamp": 1797645600000,
       "sport": "축구"
     },
     {
-      "homeTeam": "아로사",
-      "awayTeam": "AT 마드리드",
+      "homeTeam": "프로시노네",
+      "awayTeam": "라치오",
       "homeScore": 0,
-      "awayScore": 5,
-      "status": "FINISHED",
-      "timestamp": 1797483600000,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797647400000,
       "sport": "축구"
     },
     {
-      "homeTeam": "나폴리",
-      "awayTeam": "피오렌티나",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "FINISHED",
-      "timestamp": 1797483600000,
-      "sport": "축구"
-    },
-    {
-      "homeTeam": "미란데스",
-      "awayTeam": "데포르티보",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "FINISHED",
-      "timestamp": 1797483600000,
-      "sport": "축구"
-    },
-    {
-      "homeTeam": "마하다혼다",
-      "awayTeam": "오사수나",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "FINISHED",
-      "timestamp": 1797483600000,
-      "sport": "축구"
-    },
-    {
-      "homeTeam": "산 안드레우",
-      "awayTeam": "발렌시아",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "FINISHED",
-      "timestamp": 1797483600000,
-      "sport": "축구"
-    },
-    {
-      "homeTeam": "리버풀",
-      "awayTeam": "본머스",
-      "homeScore": 4,
-      "awayScore": 2,
-      "status": "FINISHED",
-      "timestamp": 1797483600000,
-      "sport": "축구"
-    },
-    {
-      "homeTeam": "알 파이하",
-      "awayTeam": "알 나스르",
-      "homeScore": 2,
-      "awayScore": 4,
-      "status": "FINISHED",
-      "timestamp": 1797469200000,
-      "sport": "축구"
-    },
-    {
-      "homeTeam": "알 리야드",
-      "awayTeam": "알 이티하드",
+      "homeTeam": "텔스타",
+      "awayTeam": "빌럼 II",
       "homeScore": 0,
-      "awayScore": 2,
-      "status": "FINISHED",
-      "timestamp": 1797551100000,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797652800000,
       "sport": "축구"
     },
     {
-      "homeTeam": "SOOP",
-      "awayTeam": "GS칼텍스",
+      "homeTeam": "바이에른 뮌헨",
+      "awayTeam": "브레멘",
       "homeScore": 0,
-      "awayScore": 3,
-      "status": "FINISHED",
-      "timestamp": 1797534000000,
-      "sport": "배구"
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797654600000,
+      "sport": "축구"
     },
     {
-      "homeTeam": "삼성화재",
-      "awayTeam": "대한항공",
-      "homeScore": 1,
-      "awayScore": 3,
-      "status": "FINISHED",
-      "timestamp": 1797534000000,
-      "sport": "배구"
+      "homeTeam": "앤트워프",
+      "awayTeam": "뢰번",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797655500000,
+      "sport": "축구"
     },
     {
-      "homeTeam": "보스턴",
-      "awayTeam": "워싱턴",
-      "homeScore": 119,
-      "awayScore": 114,
-      "status": "FINISHED",
-      "timestamp": 1797498000000,
-      "sport": "농구"
+      "homeTeam": "레체",
+      "awayTeam": "인테르",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797655500000,
+      "sport": "축구"
     },
     {
-      "homeTeam": "디트로이트",
-      "awayTeam": "피닉스",
-      "homeScore": 108,
-      "awayScore": 120,
-      "status": "FINISHED",
-      "timestamp": 1797498000000,
-      "sport": "농구"
+      "homeTeam": "웨스트 브롬",
+      "awayTeam": "셰필드",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797656400000,
+      "sport": "축구"
     },
     {
-      "homeTeam": "인디애나",
-      "awayTeam": "골든스테이트",
-      "homeScore": 129,
-      "awayScore": 106,
-      "status": "FINISHED",
-      "timestamp": 1797498000000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "올랜도",
-      "awayTeam": "클리블랜드",
-      "homeScore": 112,
-      "awayScore": 130,
-      "status": "FINISHED",
-      "timestamp": 1797498000000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "샬럿",
-      "awayTeam": "LA클리퍼스",
-      "homeScore": 109,
-      "awayScore": 86,
-      "status": "FINISHED",
-      "timestamp": 1797498000000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "브루클린",
-      "awayTeam": "댈러스",
-      "homeScore": 118,
-      "awayScore": 124,
-      "status": "FINISHED",
-      "timestamp": 1797499800000,
+      "homeTeam": "워싱턴",
+      "awayTeam": "뉴욕",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797670800000,
       "sport": "농구"
     },
     {
       "homeTeam": "토론토",
-      "awayTeam": "샌안토니오",
-      "homeScore": 93,
-      "awayScore": 106,
-      "status": "FINISHED",
-      "timestamp": 1797499800000,
+      "awayTeam": "골든스테이트",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797670800000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "샬럿",
+      "awayTeam": "오클라호마",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797670800000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "보스턴",
+      "awayTeam": "유타",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797672600000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "디트로이트",
+      "awayTeam": "클리블랜드",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797672600000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "브루클린",
+      "awayTeam": "올랜도",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797672600000,
       "sport": "농구"
     },
     {
       "homeTeam": "뉴올리언즈",
-      "awayTeam": "뉴욕",
-      "homeScore": 113,
-      "awayScore": 114,
-      "status": "FINISHED",
-      "timestamp": 1797501600000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "시카고",
-      "awayTeam": "유타",
-      "homeScore": 131,
-      "awayScore": 96,
-      "status": "FINISHED",
-      "timestamp": 1797501600000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "오클라호마",
       "awayTeam": "새크라멘토",
-      "homeScore": 113,
-      "awayScore": 102,
-      "status": "FINISHED",
-      "timestamp": 1797501600000,
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797674400000,
       "sport": "농구"
     },
     {
-      "homeTeam": "멤피스",
-      "awayTeam": "마이애미",
-      "homeScore": 113,
-      "awayScore": 106,
-      "status": "FINISHED",
-      "timestamp": 1797501600000,
+      "homeTeam": "마이애미",
+      "awayTeam": "LA클리퍼스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797674400000,
       "sport": "농구"
     },
     {
-      "homeTeam": "휴스턴",
-      "awayTeam": "밀워키",
-      "homeScore": 122,
-      "awayScore": 111,
-      "status": "FINISHED",
-      "timestamp": 1797503400000,
+      "homeTeam": "밀워키",
+      "awayTeam": "피닉스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797674400000,
       "sport": "농구"
     },
     {
       "homeTeam": "미네소타",
       "awayTeam": "LA레이커스",
-      "homeScore": 118,
-      "awayScore": 121,
-      "status": "FINISHED",
-      "timestamp": 1797507000000,
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797674400000,
       "sport": "농구"
     },
     {
-      "homeTeam": "울산 현대모비스",
-      "awayTeam": "원주 DB",
-      "homeScore": 67,
-      "awayScore": 70,
-      "status": "FINISHED",
-      "timestamp": 1797534000000,
+      "homeTeam": "샌안토니오",
+      "awayTeam": "시카고",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797674400000,
       "sport": "농구"
+    },
+    {
+      "homeTeam": "멤피스",
+      "awayTeam": "휴스턴",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797674400000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "화이트캡스",
+      "awayTeam": "뉴잉글랜드",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797678000000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "제프 치바",
+      "awayTeam": "세레소 오사카",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797685200000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "교토 상가",
+      "awayTeam": "오카야마",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797685200000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "인천도시공사",
+      "awayTeam": "하남시청",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797688800000,
+      "sport": "기타"
+    },
+    {
+      "homeTeam": "현대캐피탈",
+      "awayTeam": "KB손해보험",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797688800000,
+      "sport": "배구"
+    },
+    {
+      "homeTeam": "우리은행",
+      "awayTeam": "BNK 썸",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797688800000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "서울 SK",
+      "awayTeam": "원주 DB",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797688800000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "부산 KCC",
+      "awayTeam": "울산 현대모비스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797688800000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "나고야",
+      "awayTeam": "히로시마",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797688800000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "미토",
+      "awayTeam": "FC 도쿄",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797688800000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "후쿠오카",
+      "awayTeam": "시미즈",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797690600000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "나가사키",
+      "awayTeam": "우라와",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797690600000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "비셀 고베",
+      "awayTeam": "요코하마 F.M",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797692400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "가시마",
+      "awayTeam": "도쿄 베르디",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797692400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "한국도로공사",
+      "awayTeam": "흥국생명",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797696000000,
+      "sport": "배구"
+    },
+    {
+      "homeTeam": "신한은행",
+      "awayTeam": "KB스타즈",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797696000000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "감바 오사카",
+      "awayTeam": "마치다 젤비아",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797696000000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "가와사키",
+      "awayTeam": "가시와 레이솔",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797696000000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "두산",
+      "awayTeam": "상무피닉스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797696600000,
+      "sport": "기타"
+    },
+    {
+      "homeTeam": "수원 KT",
+      "awayTeam": "창원 LG",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797697800000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "충남도청",
+      "awayTeam": "SK호크스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797704400000,
+      "sport": "기타"
+    },
+    {
+      "homeTeam": "코냐",
+      "awayTeam": "에유프스포르",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797708600000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "버밍엄",
+      "awayTeam": "웨스트햄",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797715800000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "밀월",
+      "awayTeam": "찰튼",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797715800000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "스완지",
+      "awayTeam": "프레스턴",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797715800000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "왓퍼드",
+      "awayTeam": "볼튼",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797715800000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "브렌트퍼드",
+      "awayTeam": "뉴캐슬",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797715800000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "브리스톨 C",
+      "awayTeam": "카디프",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797715800000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "바샤크셰히르",
+      "awayTeam": "에르주룸",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797717600000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "세비야",
+      "awayTeam": "라싱",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797717600000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "사수올로",
+      "awayTeam": "파르마",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797721200000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "엘버스베르크",
+      "awayTeam": "함부르크",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797723000000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "레버쿠젠",
+      "awayTeam": "프랑크푸르트",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797723000000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "아우크스부르크",
+      "awayTeam": "파더보른",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797723000000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "마인츠",
+      "awayTeam": "쾰른",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797723000000,
+      "sport": "축구"
     },
     {
       "homeTeam": "시드니FC",
       "awayTeam": "퍼스글로리",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 2,
+      "awayScore": 1,
       "status": "SCHEDULED",
       "timestamp": 1797583200000,
       "sport": "축구"
@@ -1020,27 +1255,342 @@
       "sport": "축구"
     },
     {
-      "homeTeam": "삼성화재",
-      "awayTeam": "대한항공",
-      "homeScore": 1,
-      "awayScore": 3,
+      "homeTeam": "본머스",
+      "awayTeam": "코벤트리시티",
+      "homeScore": 0,
+      "awayScore": 0,
       "status": "SCHEDULED",
-      "timestamp": 1797501600000,
-      "sport": "배구"
+      "timestamp": 1797692400000,
+      "sport": "축구"
     },
     {
-      "homeTeam": "SOOP",
-      "awayTeam": "GS칼텍스",
+      "homeTeam": "리즈U",
+      "awayTeam": "풀럼",
       "homeScore": 0,
-      "awayScore": 3,
+      "awayScore": 0,
       "status": "SCHEDULED",
-      "timestamp": 1797501600000,
-      "sport": "배구"
+      "timestamp": 1797692400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "맨체스터C",
+      "awayTeam": "헐시티",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797692400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "번리",
+      "awayTeam": "스토크시티",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797692400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "더비카운티",
+      "awayTeam": "링컨시티",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797692400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "미들즈브러",
+      "awayTeam": "포츠머스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797692400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "노리치시티",
+      "awayTeam": "울버햄프턴",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797692400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "사우스햄턴",
+      "awayTeam": "블랙번",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797692400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "렉섬",
+      "awayTeam": "QPR",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797692400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "던디Utd",
+      "awayTeam": "킬마녹",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797692400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "하이버니언",
+      "awayTeam": "세인트존스턴",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797692400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "마더웰",
+      "awayTeam": "던디FC",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797692400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "세인트미렌",
+      "awayTeam": "폴커크",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797692400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "발렌시아",
+      "awayTeam": "에스파뇰",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797693300000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "엑셀시오르",
+      "awayTeam": "AZ알크마르",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797694200000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "AC밀란",
+      "awayTeam": "코모",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797699600000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "리버풀",
+      "awayTeam": "토트넘",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797701400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "라이프치히",
+      "awayTeam": "도르트문트",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797701400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "오사수나",
+      "awayTeam": "비야레알",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797701400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "F시타르트",
+      "awayTeam": "스파르타R",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797702300000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "AS로마",
+      "awayTeam": "유벤투스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797709500000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "위트레흐트",
+      "awayTeam": "헤렌벤",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797710400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "바르셀로나",
+      "awayTeam": "소시에다드",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797710400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "애들레이드",
+      "awayTeam": "뉴캐슬제츠",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797746400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "네이메헌",
+      "awayTeam": "ADO덴하그",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797765300000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "피오렌티나",
+      "awayTeam": "볼로냐",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797766200000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "애버딘",
+      "awayTeam": "셀틱",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797768000000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "라요바예카노",
+      "awayTeam": "말라가CF",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797771600000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "캄부르",
+      "awayTeam": "흐로닝언",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797773400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "페예노르트",
+      "awayTeam": "트벤테",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797773400000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "브라이턴HA",
+      "awayTeam": "입스위치타운",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797775200000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "노팅엄",
+      "awayTeam": "에버턴",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797775200000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "선더랜드",
+      "awayTeam": "크리스탈P",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797775200000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "토리노",
+      "awayTeam": "칼리아리",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797775200000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "AC베네치아",
+      "awayTeam": "AC몬차",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797775200000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "프라이부르크",
+      "awayTeam": "슈투트가르트",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797777000000,
+      "sport": "축구"
+    },
+    {
+      "homeTeam": "레인저스FC",
+      "awayTeam": "하츠",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797777000000,
+      "sport": "축구"
     },
     {
       "homeTeam": "한국전력",
       "awayTeam": "우리카드",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
       "status": "SCHEDULED",
       "timestamp": 1797588000000,
@@ -1049,7 +1599,7 @@
     {
       "homeTeam": "IBK기업",
       "awayTeam": "현대건설",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
       "status": "SCHEDULED",
       "timestamp": 1797588000000,
@@ -1074,130 +1624,22 @@
       "sport": "배구"
     },
     {
-      "homeTeam": "보스턴",
-      "awayTeam": "워싱턴",
-      "homeScore": 119,
-      "awayScore": 114,
+      "homeTeam": "삼성화재",
+      "awayTeam": "OK저축은행",
+      "homeScore": 0,
+      "awayScore": 0,
       "status": "SCHEDULED",
-      "timestamp": 1797465600000,
-      "sport": "농구"
+      "timestamp": 1797742800000,
+      "sport": "배구"
     },
     {
-      "homeTeam": "샬럿",
-      "awayTeam": "LA 클리퍼스",
-      "homeScore": 109,
-      "awayScore": 86,
+      "homeTeam": "SOOP",
+      "awayTeam": "정관장",
+      "homeScore": 0,
+      "awayScore": 0,
       "status": "SCHEDULED",
-      "timestamp": 1797465600000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "디트로이트",
-      "awayTeam": "피닉스",
-      "homeScore": 108,
-      "awayScore": 120,
-      "status": "SCHEDULED",
-      "timestamp": 1797465600000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "인디애나",
-      "awayTeam": "골든스테이트",
-      "homeScore": 129,
-      "awayScore": 106,
-      "status": "SCHEDULED",
-      "timestamp": 1797465600000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "올랜도",
-      "awayTeam": "클리블랜드",
-      "homeScore": 112,
-      "awayScore": 130,
-      "status": "SCHEDULED",
-      "timestamp": 1797465600000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "브룩클린",
-      "awayTeam": "댈러스",
-      "homeScore": 118,
-      "awayScore": 124,
-      "status": "SCHEDULED",
-      "timestamp": 1797467400000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "토론토",
-      "awayTeam": "샌안토니오",
-      "homeScore": 93,
-      "awayScore": 106,
-      "status": "SCHEDULED",
-      "timestamp": 1797467400000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "시카고",
-      "awayTeam": "유타",
-      "homeScore": 131,
-      "awayScore": 96,
-      "status": "SCHEDULED",
-      "timestamp": 1797469200000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "멤피스",
-      "awayTeam": "마이애미",
-      "homeScore": 113,
-      "awayScore": 106,
-      "status": "SCHEDULED",
-      "timestamp": 1797469200000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "뉴올리언즈",
-      "awayTeam": "뉴욕",
-      "homeScore": 113,
-      "awayScore": 114,
-      "status": "SCHEDULED",
-      "timestamp": 1797469200000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "오클라호마",
-      "awayTeam": "새크라멘토",
-      "homeScore": 113,
-      "awayScore": 102,
-      "status": "SCHEDULED",
-      "timestamp": 1797469200000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "휴스턴",
-      "awayTeam": "밀워키",
-      "homeScore": 122,
-      "awayScore": 111,
-      "status": "SCHEDULED",
-      "timestamp": 1797471000000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "미네소타",
-      "awayTeam": "LA 레이커스",
-      "homeScore": 118,
-      "awayScore": 121,
-      "status": "SCHEDULED",
-      "timestamp": 1797474600000,
-      "sport": "농구"
-    },
-    {
-      "homeTeam": "울산모비스",
-      "awayTeam": "원주DB",
-      "homeScore": 67,
-      "awayScore": 70,
-      "status": "SCHEDULED",
-      "timestamp": 1797501600000,
-      "sport": "농구"
+      "timestamp": 1797750000000,
+      "sport": "배구"
     },
     {
       "homeTeam": "인디애나",
@@ -1229,8 +1671,8 @@
     {
       "homeTeam": "서울삼성",
       "awayTeam": "고양소노",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 71,
+      "awayScore": 79,
       "status": "SCHEDULED",
       "timestamp": 1797588000000,
       "sport": "농구"
@@ -1238,8 +1680,8 @@
     {
       "homeTeam": "삼성생명",
       "awayTeam": "하나은행",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 81,
+      "awayScore": 86,
       "status": "SCHEDULED",
       "timestamp": 1797588000000,
       "sport": "농구"
@@ -1395,6 +1837,78 @@
       "awayScore": 0,
       "status": "SCHEDULED",
       "timestamp": 1797665400000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "샬럿",
+      "awayTeam": "포틀랜드",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797721200000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "애틀랜타",
+      "awayTeam": "올랜도",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797724800000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "댈러스",
+      "awayTeam": "시카고",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797728400000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "덴버",
+      "awayTeam": "LA 레이커스",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797732000000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "안양정관장",
+      "awayTeam": "한국가스공사",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797742800000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "우리은행",
+      "awayTeam": "삼성생명",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797750000000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "고양소노",
+      "awayTeam": "서울SK",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797751800000,
+      "sport": "농구"
+    },
+    {
+      "homeTeam": "서울삼성",
+      "awayTeam": "수원KT",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "SCHEDULED",
+      "timestamp": 1797751800000,
       "sport": "농구"
     }
   ]
