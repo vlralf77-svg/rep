@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:08:19.484Z",
+  "updatedAt": "2026-12-20T07:57:18.537Z",
   "count": 257,
   "scores": [
     {
@@ -284,47 +284,45 @@
     {
       "homeTeam": "애틀랜타",
       "awayTeam": "올랜도",
-      "homeScore": 80,
-      "awayScore": 73,
-      "status": "LIVE",
+      "homeScore": 99,
+      "awayScore": 91,
+      "status": "FINISHED",
       "timestamp": 1797757200000,
-      "sport": "농구",
-      "inning": "4쿼터"
+      "sport": "농구"
     },
     {
       "homeTeam": "댈러스",
       "awayTeam": "시카고",
-      "homeScore": 53,
-      "awayScore": 41,
-      "status": "LIVE",
+      "homeScore": 128,
+      "awayScore": 107,
+      "status": "FINISHED",
       "timestamp": 1797760800000,
-      "sport": "농구",
-      "inning": "2쿼터"
+      "sport": "농구"
     },
     {
       "homeTeam": "덴버",
       "awayTeam": "LA레이커스",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 106,
+      "awayScore": 114,
+      "status": "FINISHED",
       "timestamp": 1797764400000,
       "sport": "농구"
     },
     {
       "homeTeam": "삼성화재",
       "awayTeam": "OK저축은행",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "timestamp": 1797775200000,
       "sport": "배구"
     },
     {
       "homeTeam": "안양 정관장",
       "awayTeam": "대구 한국가스공사",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 92,
+      "awayScore": 99,
+      "status": "FINISHED",
       "timestamp": 1797775200000,
       "sport": "농구"
     },
@@ -332,37 +330,41 @@
       "homeTeam": "SOOP",
       "awayTeam": "정관장",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "awayScore": 1,
+      "status": "LIVE",
       "timestamp": 1797782400000,
-      "sport": "배구"
+      "sport": "배구",
+      "inning": "2세트"
     },
     {
       "homeTeam": "우리은행",
       "awayTeam": "삼성생명",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 29,
+      "awayScore": 34,
+      "status": "LIVE",
       "timestamp": 1797782400000,
-      "sport": "농구"
+      "sport": "농구",
+      "inning": "2쿼터"
     },
     {
       "homeTeam": "서울 삼성",
       "awayTeam": "수원 KT",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 25,
+      "awayScore": 17,
+      "status": "LIVE",
       "timestamp": 1797784200000,
-      "sport": "농구"
+      "sport": "농구",
+      "inning": "1쿼터"
     },
     {
       "homeTeam": "고양 소노",
       "awayTeam": "서울 SK",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 18,
+      "awayScore": 23,
+      "status": "LIVE",
       "timestamp": 1797784200000,
-      "sport": "농구"
+      "sport": "농구",
+      "inning": "2쿼터"
     },
     {
       "homeTeam": "겐츨러빌리히",
@@ -1969,7 +1971,7 @@
     {
       "homeTeam": "삼성화재",
       "awayTeam": "OK저축은행",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
       "status": "SCHEDULED",
       "timestamp": 1797742800000,
@@ -1979,7 +1981,7 @@
       "homeTeam": "SOOP",
       "awayTeam": "정관장",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "status": "SCHEDULED",
       "timestamp": 1797750000000,
       "sport": "배구"
@@ -2149,8 +2151,8 @@
     {
       "homeTeam": "애틀랜타",
       "awayTeam": "올랜도",
-      "homeScore": 80,
-      "awayScore": 73,
+      "homeScore": 99,
+      "awayScore": 91,
       "status": "SCHEDULED",
       "timestamp": 1797724800000,
       "sport": "농구"
@@ -2158,8 +2160,8 @@
     {
       "homeTeam": "댈러스",
       "awayTeam": "시카고",
-      "homeScore": 53,
-      "awayScore": 41,
+      "homeScore": 128,
+      "awayScore": 107,
       "status": "SCHEDULED",
       "timestamp": 1797728400000,
       "sport": "농구"
@@ -2167,8 +2169,8 @@
     {
       "homeTeam": "덴버",
       "awayTeam": "LA 레이커스",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 106,
+      "awayScore": 114,
       "status": "SCHEDULED",
       "timestamp": 1797732000000,
       "sport": "농구"
@@ -2176,8 +2178,8 @@
     {
       "homeTeam": "안양정관장",
       "awayTeam": "한국가스공사",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 92,
+      "awayScore": 99,
       "status": "SCHEDULED",
       "timestamp": 1797742800000,
       "sport": "농구"
@@ -2185,8 +2187,8 @@
     {
       "homeTeam": "우리은행",
       "awayTeam": "삼성생명",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 29,
+      "awayScore": 34,
       "status": "SCHEDULED",
       "timestamp": 1797750000000,
       "sport": "농구"
@@ -2194,8 +2196,8 @@
     {
       "homeTeam": "고양소노",
       "awayTeam": "서울SK",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 18,
+      "awayScore": 23,
       "status": "SCHEDULED",
       "timestamp": 1797751800000,
       "sport": "농구"
@@ -2203,8 +2205,8 @@
     {
       "homeTeam": "서울삼성",
       "awayTeam": "수원KT",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 25,
+      "awayScore": 17,
       "status": "SCHEDULED",
       "timestamp": 1797751800000,
       "sport": "농구"
