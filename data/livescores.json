@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:57:18.537Z",
+  "updatedAt": "2026-12-20T13:56:59.828Z",
   "count": 257,
   "scores": [
     {
@@ -329,67 +329,63 @@
     {
       "homeTeam": "SOOP",
       "awayTeam": "정관장",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "LIVE",
+      "homeScore": 2,
+      "awayScore": 3,
+      "status": "FINISHED",
       "timestamp": 1797782400000,
-      "sport": "배구",
-      "inning": "2세트"
+      "sport": "배구"
     },
     {
       "homeTeam": "우리은행",
       "awayTeam": "삼성생명",
-      "homeScore": 29,
-      "awayScore": 34,
-      "status": "LIVE",
+      "homeScore": 58,
+      "awayScore": 68,
+      "status": "FINISHED",
       "timestamp": 1797782400000,
-      "sport": "농구",
-      "inning": "2쿼터"
+      "sport": "농구"
     },
     {
       "homeTeam": "서울 삼성",
       "awayTeam": "수원 KT",
-      "homeScore": 25,
-      "awayScore": 17,
-      "status": "LIVE",
+      "homeScore": 82,
+      "awayScore": 76,
+      "status": "FINISHED",
       "timestamp": 1797784200000,
-      "sport": "농구",
-      "inning": "1쿼터"
+      "sport": "농구"
     },
     {
       "homeTeam": "고양 소노",
       "awayTeam": "서울 SK",
-      "homeScore": 18,
-      "awayScore": 23,
-      "status": "LIVE",
+      "homeScore": 69,
+      "awayScore": 72,
+      "status": "FINISHED",
       "timestamp": 1797784200000,
-      "sport": "농구",
-      "inning": "2쿼터"
+      "sport": "농구"
     },
     {
       "homeTeam": "겐츨러빌리히",
       "awayTeam": "초룸",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FINISHED",
       "timestamp": 1797795000000,
       "sport": "축구"
     },
     {
       "homeTeam": "NEC 네이메헌",
       "awayTeam": "ADO 덴 하그",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "timestamp": 1797797700000,
       "sport": "축구"
     },
     {
       "homeTeam": "피오렌티나",
       "awayTeam": "볼로냐",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "FINISHED",
       "timestamp": 1797798600000,
       "sport": "축구"
     },
@@ -397,55 +393,61 @@
       "homeTeam": "애버딘",
       "awayTeam": "셀틱",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "awayScore": 3,
+      "status": "LIVE",
       "timestamp": 1797800400000,
-      "sport": "축구"
+      "sport": "축구",
+      "minute": "후반 47'"
     },
     {
       "homeTeam": "리에주",
       "awayTeam": "안더레흐트",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "awayScore": 1,
+      "status": "LIVE",
       "timestamp": 1797802200000,
-      "sport": "축구"
+      "sport": "축구",
+      "minute": "후반 12'"
     },
     {
       "homeTeam": "바예카노",
       "awayTeam": "말라가",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "LIVE",
       "timestamp": 1797804000000,
-      "sport": "축구"
+      "sport": "축구",
+      "minute": "전반종료"
     },
     {
       "homeTeam": "삼순",
       "awayTeam": "가지안테프",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "timestamp": 1797804000000,
-      "sport": "축구"
+      "sport": "축구",
+      "minute": "전반종료"
     },
     {
       "homeTeam": "캄부르",
       "awayTeam": "흐로닝언",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "timestamp": 1797805800000,
-      "sport": "축구"
+      "sport": "축구",
+      "minute": "전반 17'"
     },
     {
       "homeTeam": "페예노르트",
       "awayTeam": "트벤터",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "timestamp": 1797805800000,
-      "sport": "축구"
+      "sport": "축구",
+      "minute": "전반 17'"
     },
     {
       "homeTeam": "베네치아",
@@ -1593,16 +1595,16 @@
     {
       "homeTeam": "애들레이드",
       "awayTeam": "뉴캐슬제츠",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 1,
+      "awayScore": 1,
       "status": "SCHEDULED",
-      "timestamp": 1797746400000,
+      "timestamp": 1797753600000,
       "sport": "축구"
     },
     {
       "homeTeam": "네이메헌",
       "awayTeam": "ADO덴하그",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
       "status": "SCHEDULED",
       "timestamp": 1797765300000,
@@ -1611,8 +1613,8 @@
     {
       "homeTeam": "피오렌티나",
       "awayTeam": "볼로냐",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 1,
+      "awayScore": 3,
       "status": "SCHEDULED",
       "timestamp": 1797766200000,
       "sport": "축구"
@@ -1621,15 +1623,15 @@
       "homeTeam": "애버딘",
       "awayTeam": "셀틱",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "awayScore": 3,
+      "status": "FINISHED",
       "timestamp": 1797768000000,
       "sport": "축구"
     },
     {
       "homeTeam": "다름슈타트",
       "awayTeam": "그루터퓌르트",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
       "status": "SCHEDULED",
       "timestamp": 1797769800000,
@@ -1638,8 +1640,8 @@
     {
       "homeTeam": "하노버96",
       "awayTeam": "카이저슬라우",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 2,
+      "awayScore": 1,
       "status": "SCHEDULED",
       "timestamp": 1797769800000,
       "sport": "축구"
@@ -1647,8 +1649,8 @@
     {
       "homeTeam": "하이덴하임",
       "awayTeam": "브라운슈바이",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 1,
+      "awayScore": 1,
       "status": "SCHEDULED",
       "timestamp": 1797769800000,
       "sport": "축구"
@@ -1656,8 +1658,8 @@
     {
       "homeTeam": "라요바예카노",
       "awayTeam": "말라가CF",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 1,
+      "awayScore": 1,
       "status": "SCHEDULED",
       "timestamp": 1797771600000,
       "sport": "축구"
@@ -1674,7 +1676,7 @@
     {
       "homeTeam": "페예노르트",
       "awayTeam": "트벤테",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
       "status": "SCHEDULED",
       "timestamp": 1797773400000,
@@ -1980,8 +1982,8 @@
     {
       "homeTeam": "SOOP",
       "awayTeam": "정관장",
-      "homeScore": 0,
-      "awayScore": 1,
+      "homeScore": 2,
+      "awayScore": 3,
       "status": "SCHEDULED",
       "timestamp": 1797750000000,
       "sport": "배구"
@@ -2187,8 +2189,8 @@
     {
       "homeTeam": "우리은행",
       "awayTeam": "삼성생명",
-      "homeScore": 29,
-      "awayScore": 34,
+      "homeScore": 58,
+      "awayScore": 68,
       "status": "SCHEDULED",
       "timestamp": 1797750000000,
       "sport": "농구"
@@ -2196,8 +2198,8 @@
     {
       "homeTeam": "고양소노",
       "awayTeam": "서울SK",
-      "homeScore": 18,
-      "awayScore": 23,
+      "homeScore": 69,
+      "awayScore": 72,
       "status": "SCHEDULED",
       "timestamp": 1797751800000,
       "sport": "농구"
@@ -2205,8 +2207,8 @@
     {
       "homeTeam": "서울삼성",
       "awayTeam": "수원KT",
-      "homeScore": 25,
-      "awayScore": 17,
+      "homeScore": 82,
+      "awayScore": 76,
       "status": "SCHEDULED",
       "timestamp": 1797751800000,
       "sport": "농구"
