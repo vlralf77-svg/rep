@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:14:47.104Z",
+  "updatedAt": "2026-12-22T21:58:42.187Z",
   "count": 76,
   "scores": [
     {
@@ -194,29 +194,31 @@
     {
       "homeTeam": "브라가",
       "awayTeam": "비제우",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "FINISHED",
       "timestamp": 1797997500000,
       "sport": "축구"
     },
     {
       "homeTeam": "인테르",
       "awayTeam": "라치오",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "LIVE",
       "timestamp": 1798002000000,
-      "sport": "축구"
+      "sport": "축구",
+      "minute": "후반 49'"
     },
     {
       "homeTeam": "스포르팅 CP",
       "awayTeam": "이스토릴",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "awayScore": 1,
+      "status": "LIVE",
       "timestamp": 1798004700000,
-      "sport": "축구"
+      "sport": "축구",
+      "minute": "전반종료"
     },
     {
       "homeTeam": "워싱턴",
@@ -329,8 +331,8 @@
     {
       "homeTeam": "인테르",
       "awayTeam": "라치오",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 1,
+      "awayScore": 2,
       "status": "SCHEDULED",
       "timestamp": 1797969600000,
       "sport": "축구"
