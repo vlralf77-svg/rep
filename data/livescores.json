@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:53:15.875Z",
+  "updatedAt": "2026-12-23T07:58:50.908Z",
   "count": 76,
   "scores": [
     {
@@ -32,40 +32,39 @@
     {
       "homeTeam": "워싱턴",
       "awayTeam": "토론토",
-      "homeScore": 63,
-      "awayScore": 69,
-      "status": "LIVE",
+      "homeScore": 109,
+      "awayScore": 102,
+      "status": "FINISHED",
       "timestamp": 1798016400000,
-      "sport": "농구",
-      "inning": "3쿼터"
+      "sport": "농구"
     },
     {
       "homeTeam": "오클라호마",
       "awayTeam": "디트로이트",
-      "homeScore": 38,
-      "awayScore": 40,
-      "status": "LIVE",
+      "homeScore": 117,
+      "awayScore": 127,
+      "status": "FINISHED",
       "timestamp": 1798020000000,
-      "sport": "농구",
-      "inning": "2쿼터"
+      "sport": "농구"
     },
     {
       "homeTeam": "골든스테이트",
       "awayTeam": "댈러스",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 118,
+      "awayScore": 128,
+      "status": "FINISHED",
       "timestamp": 1798029000000,
       "sport": "농구"
     },
     {
       "homeTeam": "인천도시공사",
       "awayTeam": "상무피닉스",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 23,
+      "awayScore": 20,
+      "status": "LIVE",
       "timestamp": 1798040400000,
-      "sport": "기타"
+      "sport": "기타",
+      "inning": "후반"
     },
     {
       "homeTeam": "SK호크스",
@@ -493,8 +492,8 @@
     {
       "homeTeam": "워싱턴",
       "awayTeam": "토론토",
-      "homeScore": 66,
-      "awayScore": 69,
+      "homeScore": 109,
+      "awayScore": 102,
       "status": "SCHEDULED",
       "timestamp": 1797984000000,
       "sport": "농구"
@@ -502,8 +501,8 @@
     {
       "homeTeam": "오클라호마",
       "awayTeam": "디트로이트",
-      "homeScore": 40,
-      "awayScore": 40,
+      "homeScore": 117,
+      "awayScore": 127,
       "status": "SCHEDULED",
       "timestamp": 1797987600000,
       "sport": "농구"
@@ -511,8 +510,8 @@
     {
       "homeTeam": "골든스테이트",
       "awayTeam": "댈러스",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 118,
+      "awayScore": 128,
       "status": "SCHEDULED",
       "timestamp": 1797996600000,
       "sport": "농구"
