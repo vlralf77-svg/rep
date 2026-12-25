@@ -1,42 +1,46 @@
 {
-  "updatedAt": "2026-12-25T00:05:18.873Z",
+  "updatedAt": "2026-12-25T05:43:48.845Z",
   "count": 68,
   "scores": [
     {
       "homeTeam": "OK저축은행",
       "awayTeam": "대한항공",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "awayScore": 1,
+      "status": "LIVE",
       "timestamp": 1798207200000,
-      "sport": "배구"
+      "sport": "배구",
+      "inning": "2세트"
     },
     {
       "homeTeam": "창원 LG",
       "awayTeam": "대구 한국가스공사",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 39,
+      "awayScore": 22,
+      "status": "LIVE",
       "timestamp": 1798207200000,
-      "sport": "농구"
+      "sport": "농구",
+      "inning": "2쿼터"
     },
     {
       "homeTeam": "고양 소노",
       "awayTeam": "울산 현대모비스",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 31,
+      "awayScore": 35,
+      "status": "LIVE",
       "timestamp": 1798207200000,
-      "sport": "농구"
+      "sport": "농구",
+      "inning": "2쿼터"
     },
     {
       "homeTeam": "인천도시공사",
       "awayTeam": "두산",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 7,
+      "awayScore": 9,
+      "status": "LIVE",
       "timestamp": 1798207200000,
-      "sport": "기타"
+      "sport": "기타",
+      "inning": "전반"
     },
     {
       "homeTeam": "정관장",
@@ -312,7 +316,7 @@
       "homeTeam": "OK저축은행",
       "awayTeam": "대한항공",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "status": "SCHEDULED",
       "timestamp": 1798174800000,
       "sport": "배구"
@@ -500,8 +504,8 @@
     {
       "homeTeam": "창원LG",
       "awayTeam": "한국가스공사",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 39,
+      "awayScore": 25,
       "status": "SCHEDULED",
       "timestamp": 1798174800000,
       "sport": "농구"
@@ -509,8 +513,8 @@
     {
       "homeTeam": "고양소노",
       "awayTeam": "울산모비스",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 31,
+      "awayScore": 35,
       "status": "SCHEDULED",
       "timestamp": 1798174800000,
       "sport": "농구"
