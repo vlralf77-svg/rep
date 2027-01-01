@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:19:12.203Z",
+  "updatedAt": "2027-01-01T23:39:22.776Z",
   "count": 159,
   "scores": [
     {
@@ -268,38 +268,37 @@
       "awayTeam": "알 힐랄",
       "homeScore": 0,
       "awayScore": 1,
-      "status": "LIVE",
+      "status": "FINISHED",
       "timestamp": 1798853400000,
-      "sport": "축구",
-      "minute": "후반 39'"
+      "sport": "축구"
     },
     {
       "homeTeam": "번리",
       "awayTeam": "셰필드",
-      "homeScore": 0,
+      "homeScore": 4,
       "awayScore": 2,
-      "status": "LIVE",
+      "status": "FINISHED",
       "timestamp": 1798857000000,
-      "sport": "축구",
-      "minute": "전반 43'"
+      "sport": "축구"
     },
     {
       "homeTeam": "리즈",
       "awayTeam": "에버턴",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "FINISHED",
       "timestamp": 1798866000000,
       "sport": "축구"
     },
     {
       "homeTeam": "워싱턴",
       "awayTeam": "샌안토니오",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "SCHEDULED",
+      "homeScore": 59,
+      "awayScore": 81,
+      "status": "LIVE",
       "timestamp": 1798873200000,
-      "sport": "농구"
+      "sport": "농구",
+      "inning": "3쿼터"
     },
     {
       "homeTeam": "디트로이트",
@@ -592,7 +591,7 @@
     {
       "homeTeam": "번리",
       "awayTeam": "셰필드U",
-      "homeScore": 0,
+      "homeScore": 4,
       "awayScore": 2,
       "status": "SCHEDULED",
       "timestamp": 1798824600000,
@@ -601,8 +600,8 @@
     {
       "homeTeam": "리즈U",
       "awayTeam": "에버턴",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 3,
+      "awayScore": 1,
       "status": "SCHEDULED",
       "timestamp": 1798833600000,
       "sport": "축구"
@@ -1222,8 +1221,8 @@
     {
       "homeTeam": "워싱턴",
       "awayTeam": "샌안토니오",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 62,
+      "awayScore": 83,
       "status": "SCHEDULED",
       "timestamp": 1798840800000,
       "sport": "농구"
